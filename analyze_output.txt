@@ -1,0 +1,14 @@
+Analyzing lib...                                                
+
+   info - Use 'const' with the constructor to improve performance - lib\screens\home_screen.dart:107:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\home_screen.dart:300:41 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\home_screen.dart:307:41 - prefer_const_constructors
+   info - The private field _children could be 'final' - lib\screens\registration_screen.dart:44:44 - prefer_final_fields
+   info - Statements in a for should be enclosed in a block - lib\screens\registration_screen.dart:55:32 - curly_braces_in_flow_control_structures
+   info - Function literals shouldn't be passed to 'forEach' - lib\screens\registration_screen.dart:55:41 - avoid_function_literals_in_foreach_calls
+   info - Function literals shouldn't be passed to 'forEach' - lib\screens\registration_screen.dart:70:25 - avoid_function_literals_in_foreach_calls
+   info - Use 'const' with the constructor to improve performance - lib\screens\splash_screen.dart:133:22 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\screens\splash_screen.dart:133:39 - prefer_const_literals_to_create_immutables
+   info - Statements in a for should be enclosed in a block - lib\screens\splash_screen.dart:180:28 - curly_braces_in_flow_control_structures
+
+10 issues found. (ran in 12.1s)

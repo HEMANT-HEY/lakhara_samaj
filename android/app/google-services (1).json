@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "241139527125",
+    "project_id": "lakhara-samaj-80174",
+    "storage_bucket": "lakhara-samaj-80174.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:241139527125:android:fe97a9c521b90d840d215c",
+        "android_client_info": {
+          "package_name": "com.example.lakhara_samaj"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkFTsY44a0T0G_I51SZiE89OVyc0NYl_0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
